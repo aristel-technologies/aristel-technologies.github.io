@@ -15,6 +15,7 @@
 
   /* ---------- Theme toggle (dark / light) ---------- */
   var root = document.documentElement;
+  var english = root.lang === "en";
   var themeToggle = document.getElementById("theme-toggle");
 
   function applyTheme(theme) {
@@ -22,7 +23,9 @@
     if (themeToggle) {
       themeToggle.setAttribute(
         "aria-label",
-        theme === "light" ? "Activer le mode sombre" : "Activer le mode clair"
+        english
+          ? (theme === "light" ? "Enable dark mode" : "Enable light mode")
+          : (theme === "light" ? "Activer le mode sombre" : "Activer le mode clair")
       );
     }
   }
@@ -52,68 +55,14 @@
     });
   }
 
-  /* ---------- Language switch (FR default / EN) ---------- */
-  var dict = window.ARISTEL_I18N || { fr: {}, en: {} };
+  /* Keep the language in the URL so each page always serves the same language. */
   var langToggle = document.getElementById("lang-toggle");
-  var langLabel = document.getElementById("lang-label");
-
-  function applyLanguage(lang) {
-    if (lang !== "fr" && lang !== "en") lang = "fr";
-    var table = dict[lang] || {};
-
-    root.setAttribute("lang", lang);
-
-    document.querySelectorAll("[data-i18n]").forEach(function (el) {
-      var value = table[el.getAttribute("data-i18n")];
-      if (typeof value === "string") el.textContent = value;
-    });
-
-    document.querySelectorAll("[data-i18n-html]").forEach(function (el) {
-      var value = table[el.getAttribute("data-i18n-html")];
-      if (typeof value === "string") el.innerHTML = value;
-    });
-
-    document.querySelectorAll("[data-i18n-aria]").forEach(function (el) {
-      var value = table[el.getAttribute("data-i18n-aria")];
-      if (typeof value === "string") el.setAttribute("aria-label", value);
-    });
-
-    if (langLabel) langLabel.textContent = lang === "fr" ? "EN" : "FR";
-    if (langToggle) {
-      langToggle.setAttribute(
-        "aria-label",
-        lang === "fr" ? "Switch to English" : "Passer en français"
-      );
-    }
-  }
-
-  var storedLang = null;
-  try {
-    storedLang = localStorage.getItem("aristel-lang");
-  } catch (e) {
-    storedLang = null;
-  }
-
-  var initialLang;
-  if (storedLang === "en" || storedLang === "fr") {
-    initialLang = storedLang;
-  } else {
-    var browserLang = (navigator.language || navigator.userLanguage || "fr").toLowerCase();
-    initialLang = browserLang.indexOf("fr") === 0 ? "fr" : "en";
-  }
-
-  applyLanguage(initialLang);
-
   if (langToggle) {
-    langToggle.addEventListener("click", function () {
-      var next = root.getAttribute("lang") === "fr" ? "en" : "fr";
-      applyLanguage(next);
-      try {
-        localStorage.setItem("aristel-lang", next);
-      } catch (e) {
-        /* ignore */
-      }
-    });
+    function syncSection() {
+      langToggle.hash = location.hash;
+    }
+    syncSection();
+    window.addEventListener("hashchange", syncSection);
   }
 
   /* ---------- Mobile navigation ---------- */
@@ -160,6 +109,24 @@
   onScroll();
   window.addEventListener("scroll", onScroll, { passive: true });
 
+  /* The static scene is also the reduced-motion, data-saver and non-WebGL presentation. */
+  var canvas = document.getElementById("village-canvas");
+  var motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  var saveData = !!(navigator.connection && navigator.connection.saveData);
+  function loadVillage() {
+    if (motion.matches || saveData) return;
+    motion.removeEventListener("change", loadVillage);
+    import("./hero-scene.min.js").then(function (scene) {
+      scene.mountVillage(canvas, document.getElementById("scene-motion"), motion);
+    }).catch(function (error) {
+      console.warn("Could not initialise the connected village; retaining its poster.", error);
+    });
+  }
+  if (canvas) {
+    motion.addEventListener("change", loadVillage);
+    loadVillage();
+  }
+
   /* ---------- Scroll reveal ---------- */
   var revealEls = document.querySelectorAll(".reveal, .stagger");
 
@@ -181,6 +148,7 @@
     );
 
     revealEls.forEach(function (el) {
+      el.classList.add("observed");
       observer.observe(el);
     });
   }

@@ -4,20 +4,62 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Aristel Technologies | Conseil digital, infrastructures et talents</title>
+  <title>Aristel Technologies | WiFi Zone Box, réseaux 4G/5G et IA</title>
 
   <meta
     name="description"
-    content="Aristel Technologies accompagne les entreprises, gouvernements, universités et startups africaines dans leur transformation numérique : conseil digital, infrastructures IA et télécom, solutions numériques, talents technologiques et formation."
+    content="Découvrez WiFi Zone Box pour vendre des accès Wi-Fi, nos déploiements 4G/5G, nos infrastructures IA et nos formations pour les organisations en Afrique."
   >
 
-  <meta
-    name="keywords"
-    content="Aristel Technologies, conseil digital, infrastructure IA, télécommunications, 5G, serveurs, GPU, solutions numériques, chatbot IA, recrutement IT, talents technologiques, formation numérique, masterclass, Afrique"
-  >
+  <meta name="robots" content="max-image-preview:large">
+  <link rel="alternate" hreflang="fr" href="https://aristeltechnologies.com/">
+  <link rel="alternate" hreflang="en" href="https://aristeltechnologies.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://aristeltechnologies.com/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://aristeltechnologies.com/#organization",
+        "name": "Aristel Technologies",
+        "url": "https://aristeltechnologies.com/",
+        "logo": "https://aristeltechnologies.com/favicon/favicon-512.png",
+        "email": "aristeltechnologies@gmail.com",
+        "sameAs": [
+          "https://www.linkedin.com/company/aristel-technologies/",
+          "https://www.youtube.com/@AristelTechnologies",
+          "https://www.facebook.com/profile.php?id=61559851067440"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://aristeltechnologies.com/#website",
+        "url": "https://aristeltechnologies.com/",
+        "name": "Aristel Technologies",
+        "inLanguage": ["fr", "en"],
+        "publisher": {"@id": "https://aristeltechnologies.com/#organization"}
+      }
+    ]
+  }
+  </script>
 
   <meta name="author" content="Aristel Technologies">
   <meta name="theme-color" content="#070b14">
+  <link rel="canonical" href="https://aristeltechnologies.com/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Aristel Technologies">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://aristeltechnologies.com/">
+  <meta property="og:title" content="Aristel Technologies | Réseaux 4G/5G, WiFi Zone Box et conseil numérique">
+  <meta property="og:description" content="Réseaux mobiles, hotspot Wi-Fi payant WiFi Zone Box, infrastructures IA, conseil et formation pour les organisations africaines.">
+  <meta property="og:image" content="https://aristeltechnologies.com/images/branding/aristel-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Aristel Technologies, votre partenaire fiable en technologie et en talents">
+  <meta name="twitter:card" content="summary_large_image">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,9 +67,10 @@
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
     rel="stylesheet"
   >
-  <link rel="icon" href="/favicon/favicon.ico" sizes="any">
-  <link rel="icon" href="/favicon/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="/favicon/favicon-180.png">
+  <link rel="icon" href="/favicon/favicon.ico?v=2" sizes="any">
+  <link rel="icon" href="/favicon/favicon-32.png?v=2" type="image/png" sizes="32x32">
+  <link rel="icon" href="/favicon/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/favicon/favicon-180.png?v=2">
 
   <link rel="stylesheet" href="/css/style.css">
 </head>
@@ -39,17 +82,8 @@
     <div class="container nav-inner">
 
       <a href="#accueil" class="brand">
-        <span class="nav-logo-wrap">
-          <img
-            src="/images/logo.png"
-            alt="Logo Aristel Technologies"
-            class="nav-logo"
-          >
-        </span>
-        <span class="brand-text">
-          <span class="brand-name">ARISTEL</span>
-          <span class="brand-sub">Technologies</span>
-        </span>
+        <img class="wordmark day" src="/images/branding/aristel-logo-horizontal.png" width="570" height="152" alt="Aristel Technologies">
+        <img class="wordmark night" src="/images/branding/aristel-logo-horizontal-white.png" width="570" height="152" alt="Aristel Technologies">
       </a>
 
       <nav
@@ -57,6 +91,7 @@
         id="nav-links"
         aria-label="Navigation principale"
       >
+        <a href="#wifi-zone-box">WiFi Zone Box</a>
         <a href="#apropos" data-i18n="nav.about">À propos</a>
         <a href="#services" data-i18n="nav.services">Services</a>
         <a href="#expertise" data-i18n="nav.expertise">Expertise</a>
@@ -66,20 +101,20 @@
       </nav>
 
       <div class="nav-tools">
-        <button
+        <a
           class="lang-toggle"
           id="lang-toggle"
-          type="button"
+          href="/en/" hreflang="en" lang="en"
           aria-label="Switch to English"
         >
           <span id="lang-label">EN</span>
-        </button>
+        </a>
 
         <button
           class="theme-toggle"
           id="theme-toggle"
           type="button"
-          aria-label="Activer le mode clair"
+          aria-label="Activer le mode sombre"
         >
           <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
@@ -115,26 +150,20 @@
 
     <!-- HERO -->
     <section class="hero" id="accueil">
-      <span class="orb orb-1" aria-hidden="true"></span>
-      <span class="orb orb-2" aria-hidden="true"></span>
-
-      <div class="container">
-        <div class="hero-content reveal">
+      <div class="container hero-layout">
+        <div class="hero-content">
 
           <span class="eyebrow" data-i18n="hero.eyebrow">
-            Conseil digital, infrastructures et talents
+            Conseil &amp; infrastructures numériques
           </span>
 
           <h1 data-i18n-html="hero.title">
-            Des expertises technologiques pour
-            <span class="gradient-text">donner vie à vos projets.</span>
+            Relier les territoires. <span class="gradient-text">Réaliser vos projets.</span>
           </h1>
 
           <p class="hero-description" data-i18n="hero.desc">
-            Aristel Technologies accompagne les entreprises, institutions
-            et porteurs de projets dans la conception de solutions numériques,
-            le choix de leurs infrastructures, la mobilisation de talents
-            spécialisés et le développement des compétences.
+            Des réseaux mobiles aux infrastructures IA, Aristel réunit les technologies
+            et les talents pour concrétiser vos projets en Afrique.
           </p>
 
           <div class="hero-actions">
@@ -148,31 +177,103 @@
               </svg>
             </a>
 
-            <a href="#services" class="btn btn-secondary" data-i18n="hero.btnSecondary">
-              Découvrir nos services
+            <a href="#wifi-zone-box" class="btn btn-secondary" data-i18n="hero.btnSecondary">
+              Découvrir WiFi Zone Box
             </a>
           </div>
 
-          <p class="hero-note" data-i18n="hero.note">
-            Une approche multidisciplinaire, pragmatique et adaptée à vos besoins.
-          </p>
-
-          <div class="hero-stats">
-            <div class="hero-stat">
-              <strong class="gradient-text">IA</strong>
-              <span data-i18n="hero.stat1">Intelligence artificielle</span>
-            </div>
-            <div class="hero-stat">
-              <strong class="gradient-text">5G</strong>
-              <span data-i18n="hero.stat2">Télécommunications &amp; réseaux</span>
-            </div>
-            <div class="hero-stat">
-              <strong class="gradient-text">Cloud</strong>
-              <span data-i18n="hero.stat3">Infrastructures &amp; data centers</span>
-            </div>
-          </div>
-
         </div>
+        <div class="hero-stage">
+          <div class="village" aria-hidden="true"><canvas id="village-canvas"></canvas></div>
+          <div class="scene-legend">
+            <span aria-hidden="true">FIG. 01</span>
+            <span data-i18n="hero.scene">Le village connecté</span>
+            <button type="button" id="scene-motion" hidden>
+              <span data-i18n="hero.pause">Mettre en pause</span>
+              <span data-i18n="hero.resume" hidden>Reprendre</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section product" id="wifi-zone-box" aria-labelledby="wifi-title">
+      <div class="container product-layout">
+        <div class="product-intro">
+          <span class="eyebrow" data-i18n="wifi.eyebrow">Produit Aristel · Hotspot Wi-Fi</span>
+          <h2 id="wifi-title">WiFi Zone Box</h2>
+          <p class="product-promise" data-i18n="wifi.promise">Votre connexion Internet devient un service Wi-Fi payant.</p>
+          <p data-i18n="wifi.desc">Dans un hôtel, un maquis ou une boutique, branchez le boîtier entre votre modem et vos points d’accès. Vos clients choisissent leur forfait sur un portail à vos couleurs.</p>
+          <ul class="product-features">
+            <li data-i18n="wifi.sell">Vendez des tickets ou rechargez un compte à la caisse.</li>
+            <li data-i18n="wifi.plans">Fixez la durée, le débit et le nombre d’appareils par forfait.</li>
+            <li data-i18n="wifi.manage">Suivez les ventes et les connexions depuis un téléphone ou un PC.</li>
+          </ul>
+          <div class="product-actions">
+            <a href="mailto:aristeltechnologies@gmail.com?subject=Aristel%20WiFi%20Zone%20Box" class="btn btn-primary" data-i18n="wifi.cta">Demander une démonstration</a>
+            <a href="https://wa.me/22677996490?text=Bonjour%20Aristel%2C%20je%20souhaite%20une%20d%C3%A9monstration%20de%20la%20WiFi%20Zone%20Box." data-i18n-href="wifi.whatsappHref" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22z"></path>
+              </svg>
+              <span data-i18n="contact.whatsapp">Écrire sur WhatsApp</span>
+            </a>
+            <a href="/documents/aristel-wifi-zone-box-presentation.pdf" class="brochure" data-i18n="wifi.brochure">Présentation (PDF · FR · 6,4 Mo)</a>
+            <a href="/wifi-zone-box/" class="brochure" data-i18n="wifi.guide">Choisir et installer sa WiFi Zone Box</a>
+          </div>
+        </div>
+        <div class="product-models">
+          <figure>
+            <img src="/images/wifi-zone/pro.webp" alt="Aristel WiFi Zone Box Pro" width="760" height="287" loading="lazy">
+            <figcaption>
+              <strong>Pro</strong><span>1 WAN + 3 LAN</span>
+              <p data-i18n="wifi.pro.fit">Jusqu’à 3 points d’accès Wi-Fi branchés en direct. Idéal pour un hôtel, une école, une grande cour ou une terrasse.</p>
+            </figcaption>
+          </figure>
+          <figure>
+            <img src="/images/wifi-zone/essentiel.webp" alt="Aristel WiFi Zone Box Essentiel" width="600" height="321" loading="lazy">
+            <figcaption>
+              <strong>Essentiel</strong><span>1 WAN + 1 LAN</span>
+              <p data-i18n="wifi.ess.fit">Un point d’accès Wi-Fi branché en direct. Idéal pour une boutique, un maquis, un salon ou un petit bureau.</p>
+            </figcaption>
+          </figure>
+          <p class="models-note" data-i18n="wifi.models.note">Besoin de plus de points d’accès ? Les deux modèles acceptent un switch PoE.</p>
+        </div>
+      </div>
+      <div class="container portal-preview">
+        <h3 data-i18n="portal.title">Le portail Wi-Fi, côté client</h3>
+        <p data-i18n="portal.intro">Voici ce que vos clients voient sur leur téléphone. Sélectionnez une capture pour l’agrandir.</p>
+        <ol class="portal-gallery">
+          <li>
+            <a class="portal-card" href="/images/wifi-zone/portail-accueil.webp">
+              <img src="/images/wifi-zone/portail-accueil.webp" alt="" width="660" height="1386" loading="lazy">
+              <span class="portal-caption">
+                <small aria-hidden="true">01</small>
+                <strong data-i18n="portal.login.title">Se connecter au Wi-Fi</strong>
+                <span data-i18n="portal.login.desc">Le client saisit son ticket ou présente le code affiché à la caisse.</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="portal-card" href="/images/wifi-zone/portail-compte.webp">
+              <img src="/images/wifi-zone/portail-compte.webp" alt="" width="660" height="1386" loading="lazy">
+              <span class="portal-caption">
+                <small aria-hidden="true">02</small>
+                <strong data-i18n="portal.account.title">Choisir un forfait</strong>
+                <span data-i18n="portal.account.desc">Son solde et les tarifs sont réunis sur le même écran.</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="portal-card" href="/images/wifi-zone/portail-connecte.webp">
+              <img src="/images/wifi-zone/portail-connecte.webp" alt="" width="660" height="1386" loading="lazy">
+              <span class="portal-caption">
+                <small aria-hidden="true">03</small>
+                <strong data-i18n="portal.session.title">Voir le temps restant</strong>
+                <span data-i18n="portal.session.desc">Une fois connecté, il retrouve son forfait et l’heure de fin.</span>
+              </span>
+            </a>
+          </li>
+        </ol>
       </div>
     </section>
 
@@ -291,6 +392,9 @@
               <span>Kubernetes</span>
               <span>MLOps</span>
             </div>
+
+            <a href="#telecom" class="card-link" data-i18n="services.s2.link">Voir nos déploiements 4G/5G</a>
+            <a href="/infrastructures-ia/" class="card-link" data-i18n="ai.guide">Dimensionner une infrastructure IA</a>
           </article>
 
           <article class="card">
@@ -368,7 +472,7 @@
             </p>
 
             <div class="card-tags">
-              <span>IA &amp; Data</span>
+              <span data-i18n="training.data">IA &amp; Data</span>
               <span data-i18n="tag.cybersecurity">Cybersécurité</span>
               <span>Cloud</span>
               <span>DevOps</span>
@@ -579,49 +683,88 @@
           </h2>
 
           <p data-i18n="telecom.desc">
-            Déploiement 4G/5G, cœur de réseau, supervision et gestion des
-            abonnés : découvrez notre plateforme de gestion des réseaux mobiles.
+            Suivez le trajet d’une connexion mobile, de la carte SIM aux services en ligne, puis découvrez comment nous supervisons le réseau.
           </p>
         </div>
 
-        <div class="showcase-grid stagger">
-          <figure class="showcase-item large">
-            <img src="/images/telcom-1.jpg" alt="Tableau de bord de gestion des abonnés mobiles Aristel — cartes SIM, station radio et sessions PDU" loading="lazy">
+        <h3 class="telecom-subtitle" data-i18n="telecom.path.title">Un déploiement 4G/5G de bout en bout</h3>
+        <ol class="network-path">
+          <li>
+            <img src="/images/mobile-5g/iso-5g-bout-en-bout.webp" alt="" width="1800" height="456" loading="lazy">
+            <strong data-i18n="telecom.path.device">Téléphone et SIM</strong>
+            <p data-i18n="telecom.path.deviceText">La SIM permet au réseau d’identifier l’abonné.</p>
+          </li>
+          <li>
+            <img src="/images/mobile-5g/iso-5g-bout-en-bout.webp" alt="" width="1800" height="456" loading="lazy">
+            <strong data-i18n="telecom.path.radio">Antenne-relais</strong>
+            <p data-i18n="telecom.path.radioText">Elle relie le téléphone au réseau par radio.</p>
+          </li>
+          <li>
+            <img src="/images/mobile-5g/iso-5g-bout-en-bout.webp" alt="" width="1800" height="456" loading="lazy">
+            <strong data-i18n="telecom.path.core">Cœur de réseau</strong>
+            <p data-i18n="telecom.path.coreText">Il vérifie les droits d’accès et achemine les données.</p>
+          </li>
+          <li>
+            <img src="/images/mobile-5g/iso-5g-bout-en-bout.webp" alt="" width="1800" height="456" loading="lazy">
+            <strong data-i18n="telecom.path.services">Services en ligne</strong>
+            <p data-i18n="telecom.path.servicesText">L’abonné accède à Internet et à ses applications.</p>
+          </li>
+        </ol>
+        <a class="diagram-link" href="/images/mobile-5g/iso-5g-bout-en-bout.png" data-i18n="telecom.path.zoom">Agrandir le schéma de déploiement</a>
+        <a class="card-link" href="/infrastructures-4g-5g/" data-i18n="telecom.guide">Préparer un déploiement 4G/5G privé</a>
+
+        <h3 class="telecom-subtitle" data-i18n="telecom.sim.title">La carte SIM Aristel en détail</h3>
+        <p class="telecom-intro" data-i18n="telecom.sim.desc">La nano-SIM se détache de son support. Ses contacts dorés assurent la liaison avec le téléphone. Sélectionnez une vue pour l’agrandir.</p>
+        <ul class="sim-designs">
+          <li><a href="/images/mobile-5g/sim-design/card.webp">
+            <img src="/images/mobile-5g/sim-design/card.webp" alt="" width="1000" height="631" loading="lazy">
+            <span data-i18n="telecom.sim.card">Support de la carte SIM</span>
+          </a></li>
+          <li><a href="/images/mobile-5g/sim-design/nano-front.webp">
+            <img src="/images/mobile-5g/sim-design/nano-front.webp" alt="" width="600" height="429" loading="lazy">
+            <span data-i18n="telecom.sim.front">Nano-SIM · face à contacts</span>
+          </a></li>
+          <li><a href="/images/mobile-5g/sim-design/nano-back.webp">
+            <img src="/images/mobile-5g/sim-design/nano-back.webp" alt="" width="600" height="429" loading="lazy">
+            <span data-i18n="telecom.sim.back">Nano-SIM · face imprimée</span>
+          </a></li>
+          <li><a href="/images/mobile-5g/sim-design/chip.webp">
+            <img src="/images/mobile-5g/sim-design/chip.webp" alt="" width="600" height="500" loading="lazy">
+            <span data-i18n="telecom.sim.chip">Détail des contacts</span>
+          </a></li>
+        </ul>
+
+        <h3 class="telecom-subtitle" data-i18n="telecom.console">La plateforme de supervision en images</h3>
+        <div class="showcase-grid">
+          <figure class="showcase-item">
+            <a href="/images/mobile-5g/09-topology.jpg"><img src="/images/mobile-5g/09-topology.jpg" alt="Topologie du réseau 5G" data-i18n-alt="telecom.c1.title" width="1600" height="914" loading="lazy"></a>
             <figcaption class="showcase-caption">
-              <strong data-i18n="telecom.c1.title">Supervision des abonnés</strong>
-              <span data-i18n="telecom.c1.text">Cartes SIM, stations radio &amp; sessions PDU</span>
+              <strong data-i18n="telecom.c1.title">Topologie du réseau 5G</strong>
+              <span data-i18n="telecom.c1.text">Du terminal au cœur de réseau : les liaisons en un coup d’œil.</span>
             </figcaption>
           </figure>
 
-          <figure class="showcase-item tall">
-            <img src="/images/telcom-5.jpg" alt="Visualisation d'association gNB-UE — station radio et appareils connectés" loading="lazy">
+          <figure class="showcase-item">
+            <a href="/images/mobile-5g/07-gnb-detail.jpg"><img src="/images/mobile-5g/07-gnb-detail.jpg" alt="Stations radio gNB" data-i18n-alt="telecom.c2.title" width="1600" height="770" loading="lazy"></a>
             <figcaption class="showcase-caption">
-              <strong data-i18n="telecom.c2.title">Association gNB · UE</strong>
-              <span data-i18n="telecom.c2.text">Stations radio &amp; terminaux connectés</span>
+              <strong data-i18n="telecom.c2.title">Stations radio gNB</strong>
+              <span data-i18n="telecom.c2.text">Identité, état et terminaux rattachés à chaque station.</span>
             </figcaption>
           </figure>
 
-          <figure class="showcase-item tall">
-            <img src="/images/telcom-3.jpg" alt="Liste des abonnés avec statut de connexion et forfaits data" loading="lazy">
+          <figure class="showcase-item">
+            <a href="/images/mobile-5g/05-subscriber-live.jpg"><img src="/images/mobile-5g/05-subscriber-live.jpg" alt="Suivi d’un abonné" data-i18n-alt="telecom.c3.title" width="1600" height="914" loading="lazy"></a>
             <figcaption class="showcase-caption">
-              <strong data-i18n="telecom.c3.title">Gestion des forfaits</strong>
-              <span data-i18n="telecom.c3.text">Statut de connexion &amp; consommation data</span>
+              <strong data-i18n="telecom.c3.title">Suivi d’un abonné</strong>
+              <span data-i18n="telecom.c3.text">Sessions actives et activité du terminal en direct.</span>
             </figcaption>
           </figure>
 
-          <figure class="showcase-item wide">
-            <img src="/images/telcom-4.jpg" alt="Fiches détaillées des abonnés 5G — IMSI, SUPI, station radio et QoS" loading="lazy">
+          <figure class="showcase-item">
+            <a href="/images/mobile-5g/03-subscriber-cards.jpg"><img src="/images/mobile-5g/03-subscriber-cards.jpg" alt="Les abonnés en un coup d’œil" data-i18n-alt="telecom.c4.title" width="1600" height="914" loading="lazy"></a>
             <figcaption class="showcase-caption">
-              <strong data-i18n="telecom.c4.title">Cœur de réseau 5G</strong>
-              <span data-i18n="telecom.c4.text">IMSI, SUPI, QoS &amp; sessions data en temps réel</span>
-            </figcaption>
-          </figure>
-
-          <figure class="showcase-item wide">
-            <img src="/images/telcom-2.jpg" alt="Vue tableau des abonnés mobiles avec recherche et tri" loading="lazy">
-            <figcaption class="showcase-caption">
-              <strong data-i18n="telecom.c5.title">Console d'exploitation</strong>
-              <span data-i18n="telecom.c5.text">Recherche, tri &amp; suivi des abonnés</span>
+              <strong data-i18n="telecom.c4.title">Les abonnés en un coup d’œil</strong>
+              <span data-i18n="telecom.c4.text">Une fiche par téléphone pour voir qui est connecté.</span>
             </figcaption>
           </figure>
         </div>
@@ -632,22 +775,22 @@
     <section class="section section-alt" id="formations">
       <div class="container training-grid">
 
-        <div class="training-visual reveal" aria-hidden="true">
-          <span class="tv-orb"></span>
-          <div class="tv-labels">
-            <span>IA</span>
-            <span>TELECOM</span>
-            <span>CLOUD</span>
-            <span>DIGITAL</span>
-          </div>
+        <div class="training-visual reveal">
+          <span class="tv-orb" aria-hidden="true"></span>
           <div class="tv-core">
-            <span class="tv-ring">
+            <span class="tv-ring" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M22 10L12 5 2 10l10 5 10-5z"></path>
                 <path d="M6 12v5c0 1 2.5 2.5 6 2.5s6-1.5 6-2.5v-5"></path>
               </svg>
             </span>
             <strong data-i18n="training.visual">Comprendre la technologie pour mieux décider.</strong>
+          </div>
+          <div class="tv-labels" aria-hidden="true">
+            <span data-i18n="training.ai">IA</span>
+            <span>TELECOM</span>
+            <span>CLOUD</span>
+            <span>DIGITAL</span>
           </div>
         </div>
 
@@ -672,12 +815,12 @@
           </p>
 
           <div class="chip-row">
-            <span class="chip">Intelligence Artificielle</span>
+            <span class="chip" data-i18n="training.artificial">Intelligence artificielle</span>
             <span class="chip">Data Science</span>
             <span class="chip" data-i18n="tag.cybersecurity">Cybersécurité</span>
             <span class="chip" data-i18n="tag.webMobileDev">Développement Web &amp; Mobile</span>
             <span class="chip">Cloud Computing</span>
-            <span class="chip">Télécom 4G/5G</span>
+            <span class="chip" data-i18n="training.telecom">Télécom 4G/5G</span>
             <span class="chip">DevOps</span>
             <span class="chip">IoT</span>
           </div>
@@ -790,6 +933,13 @@
               aristeltechnologies@gmail.com
             </a>
 
+            <a href="https://wa.me/22677996490?text=Bonjour%20Aristel%2C%20je%20souhaite%20%C3%A9changer%20sur%20un%20projet." data-i18n-href="contact.whatsappHref" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22z"></path>
+              </svg>
+              WhatsApp · +226 77 99 64 90
+            </a>
+
             <a
               href="https://www.linkedin.com/company/aristel-technologies/"
               target="_blank"
@@ -828,8 +978,8 @@
 
       <div>
         <div class="footer-brand">
-          <img src="/images/logo.png" alt="Logo Aristel Technologies">
-          <strong>ARISTEL Technologies</strong>
+          <img class="wordmark day" src="/images/branding/aristel-logo-horizontal.png" width="570" height="152" alt="Aristel Technologies" loading="lazy">
+          <img class="wordmark night" src="/images/branding/aristel-logo-horizontal-white.png" width="570" height="152" alt="Aristel Technologies" loading="lazy">
         </div>
         <p class="footer-copy">
           &copy; <span id="current-year"></span>
@@ -838,6 +988,7 @@
       </div>
 
       <div class="footer-links">
+        <a href="#wifi-zone-box">WiFi Zone Box</a>
         <a href="#apropos" data-i18n="nav.about">À propos</a>
         <a href="#services" data-i18n="nav.services">Services</a>
         <a href="#formations" data-i18n="nav.training">Formations</a>
@@ -848,7 +999,6 @@
     </div>
   </footer>
 
-  <script src="/js/i18n.js" defer></script>
   <script src="/js/main.js" defer></script>
 
 </body>

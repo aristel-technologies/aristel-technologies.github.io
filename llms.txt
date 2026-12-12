@@ -1,0 +1,18 @@
+# Aristel Technologies
+
+> Conseil numérique, réseaux mobiles, hotspots Wi-Fi, infrastructures IA et formation en Afrique.
+
+- [Accueil](https://aristeltechnologies.com/)
+- [English homepage](https://aristeltechnologies.com/en/)
+
+## Solutions en français
+
+- [Aristel WiFi Zone Box](https://aristeltechnologies.com/wifi-zone-box/): Vendez des accès Wi-Fi par ticket ou compte rechargeable. Comparez les boîtiers Essentiel et Pro et découvrez le portail client Aristel.
+- [Déploiement de réseaux privés 4G/5G](https://aristeltechnologies.com/infrastructures-4g-5g/): Préparez le déploiement d’un réseau mobile privé avec Aristel : couverture radio, cartes SIM, cœur de réseau et suivi des connexions.
+- [Conseil en infrastructures IA](https://aristeltechnologies.com/infrastructures-ia/): Aristel accompagne le choix de vos GPU, serveurs, réseaux et solutions de stockage pour entraîner des modèles ou déployer une application IA.
+
+## Solutions in English
+
+- [Aristel WiFi Zone Box](https://aristeltechnologies.com/en/wifi-zone-box/): Sell Wi-Fi access with tickets or prepaid accounts. Compare Essentiel and Pro, connect your access points and explore the Aristel guest portal.
+- [Private 4G/5G network deployment](https://aristeltechnologies.com/en/infrastructures-4g-5g/): Plan a private mobile network with Aristel, from radio coverage and SIM cards to the mobile core and live subscriber monitoring.
+- [AI infrastructure consulting](https://aristeltechnologies.com/en/infrastructures-ia/): Plan GPU capacity, servers, networking and storage with Aristel for model training and production AI applications.
